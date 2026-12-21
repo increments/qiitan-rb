@@ -96,7 +96,7 @@ GEM
       concurrent-ruby (~> 1.0)
     increments-schedule (0.18.0)
       holiday_japan (~> 1.1)
-    io-console (0.9.5)
+    io-console (0.9.6)
     io-endpoint (0.15.2)
     io-event (1.14.0)
     io-stream (0.11.0)
@@ -153,8 +153,8 @@ GEM
       connection_pool
     redis-namespace (1.11.0)
       redis (>= 4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     rouge (4.2.0)
     ruboty (1.5.0)
       activesupport
